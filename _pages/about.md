@@ -31,8 +31,8 @@ latest_posts:
 ---
 <style>
 :root {
-  --global-theme-color: #2e7d32;
-  --global-hover-color: #2e7d32;
+  --global-theme-color: #25832a;
+  --global-hover-color: #18711d;
 }
 
 html[data-theme="dark"] {
