@@ -29,6 +29,17 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+<style>
+:root {
+  --global-theme-color: #2e7d32;
+  --global-hover-color: #2e7d32;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #81c784;
+  --global-hover-color: #81c784;
+}
+</style>
 
 I am a 4th-year PhD student in Linguistics at New York University (NYU), where I work with [Prof. Liina Pylkkänen](https://wp.nyu.edu/neurolinglab/people/liina-pylkkanen/) at the [Neuroscience of Language Lab (NeLLab)](https://wp.nyu.edu/nellab/).
 
