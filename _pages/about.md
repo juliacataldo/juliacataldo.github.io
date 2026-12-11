@@ -31,10 +31,10 @@ latest_posts:
 ---
 <style>
 :root {
-  --global-bg-color: #f7f2e8;
+  --global-bg-color: #fdfaf5;
   --global-text-color: #332c26;
   --global-text-color-light: #6d6256;
-  --global-theme-color: #365b3c;
+  --global-theme-color: #2aa13e;
   --global-hover-color: #955134;
 }
 
