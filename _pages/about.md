@@ -34,7 +34,7 @@ latest_posts:
   --global-bg-color: #f7f5f3;
   --global-text-color: #332c26;
   --global-text-color-light: #6d6256;
-  --global-theme-color: #48a72d;
+  --global-theme-color: #33841d;
   --global-hover-color: #a26eec;
 }
 
