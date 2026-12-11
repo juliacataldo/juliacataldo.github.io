@@ -31,14 +31,20 @@ latest_posts:
 ---
 <style>
 :root {
-  --global-theme-color: #25832a;
-  --global-hover-color: #18711d;
+  --global-bg-color: #f7f2e8;
+  --global-text-color: #332c26;
+  --global-text-color-light: #6d6256;
+  --global-theme-color: #365b3c;
+  --global-hover-color: #955134;
 }
 
-html[data-theme="dark"] {
-  --global-theme-color: #81c784;
-  --global-hover-color: #81c784;
+.post a:hover {
+  color: var(--global-hover-color);
 }
+
+.social .contact-icons {
+  font-size: 2.5rem;
+
 </style>
 
 I am a 4th-year PhD student in Linguistics at New York University (NYU), where I work with [Prof. Liina Pylkkänen](https://wp.nyu.edu/neurolinglab/people/liina-pylkkanen/) at the [Neuroscience of Language Lab (NeLLab)](https://wp.nyu.edu/nellab/).
