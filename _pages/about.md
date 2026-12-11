@@ -34,8 +34,8 @@ latest_posts:
   --global-bg-color: #f7f5f3;
   --global-text-color: #332c26;
   --global-text-color-light: #6d6256;
-  --global-theme-color: #25832a;
-  --global-hover-color: #6eec92;
+  --global-theme-color: #881db6;
+  --global-hover-color: #ce6eec;
 }
 
 .post a:hover {
